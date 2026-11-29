@@ -35,3 +35,10 @@ program 3:
 Develop a C program to simulate Producer-Consumer Problem using semaphores
 ##output
 ![Producer-consumer-output](program3.png)
+
+
+PROGRAM 4 :
+Develop a  C program which demonstrates interprocess communication between a reader process and writer process. Use mkfifo, open, read,write and close API’s in your program.
+##output
+![program4_output](reader.png)
+![program4_output](writer.png)

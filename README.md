@@ -53,3 +53,19 @@ PROGRAM 5
 ![program5_output](prog5_2.png)
 ![program5_output](prog5_3.png)
 ![program5_output](prog5_4.png)
+
+
+PROGRAM 6
+Develop a C program to simulate the following contiguous memory allocation
+Techniques: 
+
+a) Worst fit 
+![program6a_output](program6a.png)
+
+
+b) Best fit
+![program6b_output](program6b.png)
+
+
+c) First fit
+![program6c_output](program6c.png)

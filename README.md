@@ -42,3 +42,14 @@ Develop a  C program which demonstrates interprocess communication between a rea
 ##output
 ![program4_output](reader.png)
 ![program4_output](writer.png)
+
+
+
+PROGRAM 5
+ Develop a C program to simulate Banker’s algorithm for deadlock avoidance
+##output
+
+![program5_output](prog5_1.png)
+![program5_output](prog5_2.png)
+![program5_output](prog5_3.png)
+![program5_output](prog5_4.png)

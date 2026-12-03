@@ -69,3 +69,26 @@ b) Best fit
 
 c) First fit
 ![program6c_output](program6c.png)
+
+
+PROGRAM 7
+7. Develop a C program to simulate page replacement algorithms: a) FIFO b) LRU
+![program7_output](program7.png)
+
+PROGRAM 8
+8. Simulate following File Organization Techniques 
+a) Single level directory 
+![program8a_output](program8a.png)
+
+
+b) Two level directory
+![program8b_output](program8b.png)
+
+
+PROGRAM 9
+9. Develop a C program to simulate the Linked file allocation strategies
+![program9_output](program9.png)
+
+PROGRAM 10
+10. Develop a C program to simulate SCAN disk scheduling algorithm
+![program10_output](program10.png)
